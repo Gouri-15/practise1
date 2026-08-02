@@ -1,4 +1,4 @@
-# practise1
+cd# practise1
 this is my first git repository
 <br>
-author Gouri
+author  jadhav {Gouri}
